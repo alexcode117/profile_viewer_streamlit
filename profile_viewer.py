@@ -6,6 +6,8 @@ import json
 # Conectar a un nodo de Hive
 h = Hive(node=["https://api.hive.blog"])
 
+st.write("# Visor de Perfiles de Hive")
+
 def get_account_info(username):
     # Crear una instancia de Account
     account = Account(username, blockchain_instance=h)
